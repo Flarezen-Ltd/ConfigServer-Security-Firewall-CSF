@@ -4,22 +4,14 @@ A comprehensive iptables firewall and security suite for Linux servers with Logi
 
 ## Installation
 
-### Quick Installation from GitHub
-
-```bash
-git clone https://github.com/your-username/csf.git
-cd csf
-sudo sh install.sh
-```
-
 ### Standard Installation
 
 1. Download and extract:
 ```bash
 cd /usr/src
-rm -fv csf.tgz
-wget https://download.configserver.com/csf.tgz
-tar -xzf csf.tgz
+rm -fv csf.tar.gz
+wget https://github.com/Flarezen-Ltd/ConfigServer-Security-Firewall-CSF/archive/refs/tags/csf.tar.gz
+tar -xzf csf.tar.gz
 cd csf
 ```
 
